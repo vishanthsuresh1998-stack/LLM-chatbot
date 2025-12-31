@@ -1,0 +1,20 @@
+services:
+  backend:
+    build:
+      context: ./backend     # build context is backend folder
+      dockerfile: Dockerfile
+    container_name: rag-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/vectorstore:/app/vectorstore
+    env_file:
+      - ./backend/.env
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: rag-frontend
+    ports:
+      - "5173:80"

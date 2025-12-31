@@ -1,0 +1,26 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+venv/
+
+# ===== Environment Variables =====
+.env
+
+# ===== Vector Stores / Generated Data =====
+vectorstore/
+data/chunks/*.bin
+data/chunks/*.pkl
+
+# ===== Node / Frontend =====
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# ===== Docker Artifacts =====
+*.tar
+
+# ===== Logs =====
+*.log
+
+# ===== OS =====
+.DS_Store
