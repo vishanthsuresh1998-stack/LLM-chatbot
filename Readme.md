@@ -7,6 +7,3 @@ docker load -i backend.tar
 docker load -i frontend.tar
 docker compose up
 "
-## Access
-Frontend: http://localhost:5173  
-Backend API Docs: http://localhost:8000/docs
